@@ -5,7 +5,7 @@
   "week_end": "2026-12-27",
   "slot": "weekly-0800",
   "ig_user_id": "17841415859478155",
-  "status": "publishing",
+  "status": "published",
   "caption": "台北天氣貓｜下週七天喵報\n2026-12-21 – 2026-12-27\n你排下週行程，我排七天午睡。先看看天空有沒有別的安排。🐱\n\n週一 12-21：陰天，最高 16°C／最低 12°C，每日最高降雨機率 8%。\n週二 12-22：晴時多雲，最高 22°C／最低 15°C，每日最高降雨機率 0%。\n週三 12-23：陰天，最高 24°C／最低 18°C，每日最高降雨機率 4%。\n週四 12-24：晴時多雲，最高 26°C／最低 19°C，每日最高降雨機率 4%。\n週五 12-25：毛毛雨，最高 22°C／最低 13°C，每日最高降雨機率 85%。\n週六 12-26：陰天，最高 14°C／最低 11°C，每日最高降雨機率 66%。\n週日 12-27：陰天，最高 16°C／最低 11°C，每日最高降雨機率 3%。\n\n雨傘值班表：週五、週六降雨機率達 50% 以上，記得帶傘。\n出遊候選日：週二降雨機率相對最低（0%）。先列候選，出門前再確認。\n衣櫃備忘錄：全週最高 26°C、最低 11°C。穿搭看每日預報；貓的毛外套不外借。\n\n越後面的日期變動可能越大，出門前請看每日喵報。\n喜歡這隻愛碎念的天氣貓，就幫我點個愛心 ❤️、追蹤台北天氣貓！每天早晚一起看天氣，先問貓再出門。🐾\n資料：Open-Meteo｜取得時間 2026-12-20T08:13+08:00\n\n— English pawcast —\nTaipei Meowcast | Next-week pawcast\n2026-12-21 – 2026-12-27\nYour week has plans. Mine has seven naps. Let's check the sky first. 🐱\n\nMon 12-21: Overcast, high 16°C / low 12°C, peak rain chance 8%.\nTue 12-22: Partly cloudy, high 22°C / low 15°C, peak rain chance 0%.\nWed 12-23: Overcast, high 24°C / low 18°C, peak rain chance 4%.\nThu 12-24: Partly cloudy, high 26°C / low 19°C, peak rain chance 4%.\nFri 12-25: Drizzle, high 22°C / low 13°C, peak rain chance 85%.\nSat 12-26: Overcast, high 14°C / low 11°C, peak rain chance 66%.\nSun 12-27: Overcast, high 16°C / low 11°C, peak rain chance 3%.\n\nBrolly roster: Fri, Sat: rain chance reaches 50% or more. Pack a brolly.\nOutdoor shortlist: Tue has the lowest rain chance (0%). A candidate, not a promise; check again before heading out.\nWardrobe memo: Weekly high 26°C; weekly low 11°C. Check each day's forecast. My fur coat is not available to borrow.\n\nLater dates may change more. Check the daily pawcast before heading out.\nEnjoy the pawcast? Tap the heart ❤️ and follow for weather with cat attitude every morning and evening. 🐾\n\nSource: Open-Meteo | Retrieved: 2026-12-20T08:13+08:00\n#TaipeiCat #TaipeiMeowcast #TaipeiWeather #WeatherCat #Taipei101 #Taipei #Taiwan #台北天氣 #台北生活 #WeeklyWeather",
   "image_urls": [
     "https://raw.githubusercontent.com/audreywang9898-sudo/meowcast-media/main/weekly/taipei/2026-12-20/run-50558032035-1/slide-1.jpg",
@@ -19,5 +19,7 @@
   "run_id": "50558032035",
   "prepared_at": "2026-12-20T00:14:20+00:00",
   "container_id": "18152888902528650",
-  "attempted_at": "2026-12-20T00:14:40+00:00"
+  "attempted_at": "2026-12-20T00:14:40+00:00",
+  "media_id": "18080422061470763",
+  "published_at": "2026-12-20T00:14:46+00:00"
 }

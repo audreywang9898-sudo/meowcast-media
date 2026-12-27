@@ -11,7 +11,9 @@
     "https://raw.githubusercontent.com/audreywang9898-sudo/meowcast-media/main/weekly/taipei/2026-12-27/run-52032131556-1/slide-1.jpg",
     "https://raw.githubusercontent.com/audreywang9898-sudo/meowcast-media/main/weekly/taipei/2026-12-27/run-52032131556-1/slide-2.jpg"
   ],
-  "children": [],
+  "children": [
+    "18153532576528650"
+  ],
   "previous_publications": [],
   "run_id": "52032131556",
   "prepared_at": "2026-12-27T00:35:50+00:00"

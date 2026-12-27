@@ -5,7 +5,7 @@
   "week_end": "2027-01-03",
   "slot": "weekly-0800",
   "ig_user_id": "17841415859478155",
-  "status": "publishing",
+  "status": "published",
   "caption": "台北天氣貓｜下週七天喵報\n2026-12-28 – 2027-01-03\n你排下週行程，我排七天午睡。先看看天空有沒有別的安排。🐱\n\n週一 12-28：有霧，最高 20°C／最低 9°C，每日最高降雨機率 0%。\n週二 12-29：毛毛雨，最高 24°C／最低 14°C，每日最高降雨機率 18%。\n週三 12-30：陰天，最高 27°C／最低 17°C，每日最高降雨機率 8%。\n週四 12-31：毛毛雨，最高 25°C／最低 17°C，每日最高降雨機率 55%。\n週五 01-01：毛毛雨，最高 19°C／最低 13°C，每日最高降雨機率 88%。\n週六 01-02：毛毛雨，最高 16°C／最低 11°C，每日最高降雨機率 47%。\n週日 01-03：毛毛雨，最高 14°C／最低 10°C，每日最高降雨機率 35%。\n\n雨傘值班表：週四、週五降雨機率達 50% 以上，記得帶傘。\n出遊候選日：週一降雨機率相對最低（0%）。先列候選，出門前再確認。\n衣櫃備忘錄：全週最高 27°C、最低 9°C。穿搭看每日預報；貓的毛外套不外借。\n\n越後面的日期變動可能越大，出門前請看每日喵報。\n喜歡這隻愛碎念的天氣貓，就幫我點個愛心 ❤️、追蹤台北天氣貓！每天早晚一起看天氣，先問貓再出門。🐾\n資料：Open-Meteo｜取得時間 2026-12-27T08:34+08:00\n\n— English pawcast —\nTaipei Meowcast | Next-week pawcast\n2026-12-28 – 2027-01-03\nYour week has plans. Mine has seven naps. Let's check the sky first. 🐱\n\nMon 12-28: Fog, high 20°C / low 9°C, peak rain chance 0%.\nTue 12-29: Drizzle, high 24°C / low 14°C, peak rain chance 18%.\nWed 12-30: Overcast, high 27°C / low 17°C, peak rain chance 8%.\nThu 12-31: Drizzle, high 25°C / low 17°C, peak rain chance 55%.\nFri 01-01: Drizzle, high 19°C / low 13°C, peak rain chance 88%.\nSat 01-02: Drizzle, high 16°C / low 11°C, peak rain chance 47%.\nSun 01-03: Drizzle, high 14°C / low 10°C, peak rain chance 35%.\n\nBrolly roster: Thu, Fri: rain chance reaches 50% or more. Pack a brolly.\nOutdoor shortlist: Mon has the lowest rain chance (0%). A candidate, not a promise; check again before heading out.\nWardrobe memo: Weekly high 27°C; weekly low 9°C. Check each day's forecast. My fur coat is not available to borrow.\n\nLater dates may change more. Check the daily pawcast before heading out.\nEnjoy the pawcast? Tap the heart ❤️ and follow for weather with cat attitude every morning and evening. 🐾\n\nSource: Open-Meteo | Retrieved: 2026-12-27T08:34+08:00\n#TaipeiCat #TaipeiMeowcast #TaipeiWeather #WeatherCat #Taipei101 #Taipei #Taiwan #台北天氣 #台北生活 #WeeklyWeather",
   "image_urls": [
     "https://raw.githubusercontent.com/audreywang9898-sudo/meowcast-media/main/weekly/taipei/2026-12-27/run-52032131556-1/slide-1.jpg",
@@ -19,5 +19,7 @@
   "run_id": "52032131556",
   "prepared_at": "2026-12-27T00:35:50+00:00",
   "container_id": "18153532612528650",
-  "attempted_at": "2026-12-27T00:36:05+00:00"
+  "attempted_at": "2026-12-27T00:36:05+00:00",
+  "media_id": "17980945661939562",
+  "published_at": "2026-12-27T00:36:10+00:00"
 }
